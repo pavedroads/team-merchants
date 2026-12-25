@@ -60,5 +60,8 @@ A card never passes through this app. The browser sends its token to payments it
 
 ## Not there yet
 
-- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
+- A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
+- The alarm for slow calls. It is written, and nobody has seen it ring.
 - A new link for a business that has lost its own.
+
+The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
