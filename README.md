@@ -27,6 +27,6 @@ No secret, no customer, no incident, no open flaw. Everybody can read these page
 
 ## Not there yet
 
-These pages are from 25 December 2026. On that day the app, the alarms and the command `pave` were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
+These pages are from 25 December 2026, the day on which the app went live. The businesses on it are played by small programs of ours. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
 
 Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/handbook/teams/).

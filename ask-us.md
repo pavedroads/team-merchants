@@ -2,7 +2,7 @@
 
 **A business can't open its page now?** Don't wait for me. Open [merchant-app](merchant-app.md). Whoever is on call can go back a version alone, at any hour.
 
-**Anything else?** [Open an issue](https://github.com/pavedroads/team-merchants/issues/new/choose). I work alone, and read new ones once a day. When I am away, Checkout looks after them.
+**Anything else?** [Open an issue](https://github.com/pavedroads/team-merchants/issues/new/choose). It becomes a card on [my board](https://github.com/orgs/pavedroads/projects/7) within the hour. I work alone, and read new ones once a day. When I am away, Checkout looks after them.
 
 Tell me what kind of business asked, and how many have asked before. Write no name. Everybody can read the issue.
 
@@ -22,8 +22,4 @@ No. It may look, and nothing else. [Why it may only look](decisions.md#an-agent-
 
 ## You don't work here?
 
-Ask in the same place. A person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
-
-## Not there yet
-
-Your issue does not become a card on [my board](https://github.com/orgs/pavedroads/projects/7) by itself. Until it does, everything stands in the issue.
+Ask in the same place. I put your card onto the board by hand, and a person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
