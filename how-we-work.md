@@ -34,4 +34,4 @@ I mark myself as away. Then Checkout reads and says yes in my place. A card that
 
 ## Not there yet
 
-The app, its test copy, and the page for a yes. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/)
+The app, its test copy, and the page for a yes. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)

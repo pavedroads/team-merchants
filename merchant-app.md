@@ -10,7 +10,7 @@ A business signs up here, sees its money, and gives some of it back.
     pave release rollback merchant-app --reason "the page does not open"
     ```
 
-2. **The page does not open?** Try another page of ours. If that fails too, the way in is broken, and Platform mends it. [The steps](https://pavedroads.dev/alarms/page-does-not-open/)
+2. **The page does not open?** Try another page of ours. If that fails too, the way in is broken, and Platform mends it. [The steps](https://pavedroads.github.io/handbook/alarms/page-does-not-open/)
 
 3. **The page opens, and a part of it is empty?** Then look at the app behind that part:
 
@@ -60,5 +60,5 @@ A card never passes through this app. The browser sends its token to payments it
 
 ## Not there yet
 
-- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/) says how far they are.
+- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
 - A new link for a business that has lost its own.
