@@ -19,7 +19,7 @@ A business signs up here, sees its money, and gives some of it back.
     - payouts: [payouts](https://github.com/pavedroads/team-settlement/blob/main/payouts.md)
     - signing up: the identity check, another company. We can only wait
 
-4. **None of these?** Open [the runbook](https://github.com/pavedroads/app-web-merchant-app/blob/main/docs/when-it-fails.md), beside the code.
+4. **None of these?** Open [the runbook](https://github.com/pavedroads/product-web-merchant-app/blob/main/docs/when-it-fails.md), beside the code.
 
 While this app is down, no money is lost. Payouts leave at night without it.
 
@@ -52,7 +52,7 @@ A card never passes through this app. The browser sends its token to payments it
 
 - The card processor is a pretend one, and our own `web` shows its card page. That page does not open? Then it is this app.
 - To see a business refused, use a company number that ends in 9. It is never found.
-- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/app-web-merchant-app/blob/main/app.yaml).
+- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/product-web-merchant-app/blob/main/app.yaml).
 
 ## Who to ask
 
