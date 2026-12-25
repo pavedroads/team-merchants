@@ -11,7 +11,7 @@ The people, the companies and the incidents on these pages are invented.
 
 <!-- pave:card:start -->
 
-Pave writes a card here: the lead, the people, the app, the buddy team and who is on call. Until it does, [the team file](https://github.com/pavedroads/org/blob/main/teams/merchants.yaml) says who I am.
+[The team file](https://github.com/pavedroads/org/blob/main/teams/merchants.yaml) says who leads the team, who is in it, and which team is our buddy. [The rota](https://github.com/pavedroads/org/blob/main/rota.yaml) says who is on call. One day Pave writes all of this here, as a card. No program does that yet.
 
 <!-- pave:card:end -->
 
