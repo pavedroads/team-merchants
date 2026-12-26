@@ -21,6 +21,8 @@ I write it. Somebody from Checkout reads it, and tries it on the test copy. Then
 
 Nobody from Checkout has time today? Then it waits until tomorrow. There is no exception from the second person, also not for a team of one. Going back I may do alone.
 
+A new part of the page, or a new app behind one, changes [the drawing on the front page](README.md). Whoever reads my change looks there too.
+
 ## When I am away
 
 I mark myself as away. Then Checkout reads and says yes in my place. A card that can wait, waits.

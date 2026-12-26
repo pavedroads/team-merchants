@@ -4,6 +4,10 @@ A café owner has two minutes between two customers, and one question: where is 
 
 The people, the companies and the incidents on these pages are invented.
 
+![Each part of the pages of merchant-app leans on another app. The till and the list of payments lead to the app payments, the refunds to the app refunds, both of team Checkout, and the payouts to the app payouts of team Settlement. When a part is empty, look at the app behind it.](docs/drawings/behind-the-page.png)
+
+*Its source is [behind-the-page.drawio](docs/drawings/behind-the-page.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 | You are here because | Go to |
 |---|---|
 | a business can't open its page, or a number looks wrong | [merchant-app](merchant-app.md) |
