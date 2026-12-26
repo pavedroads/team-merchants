@@ -10,7 +10,7 @@ A business signs up here, sees its money, and gives some of it back.
     pave release rollback merchant-app --reason "the page does not open"
     ```
 
-2. **The page does not open?** Try another page of ours. If that fails too, the way in is broken, and Platform mends it. [The steps](https://pavedroads.github.io/handbook/alarms/page-does-not-open/)
+2. **The page does not open?** Try another page of ours. If that fails too, the way in is broken, and Platform mends it. [The steps](https://pavedroads.github.io/company-handbook/alarms/page-does-not-open/)
 
 3. **The page opens, and a part of it is empty?** Then look at the app behind that part:
 
@@ -56,7 +56,7 @@ A card never passes through this app. The browser sends its token to payments it
 
 ## Who to ask
 
-[Ask me](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/org/blob/main/rota.yaml).
+[Ask me](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml).
 
 ## Not there yet
 
@@ -64,4 +64,4 @@ A card never passes through this app. The browser sends its token to payments it
 - The alarm for slow calls. It is written, and nobody has seen it ring.
 - A new link for a business that has lost its own.
 
-The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
+The app went live on 25 December 2026. Nobody has gone back a version of it in earnest. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/) says what else was seen.

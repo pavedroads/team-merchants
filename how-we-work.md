@@ -34,4 +34,4 @@ I mark myself as away. Then Checkout reads and says yes in my place. A card that
 
 ## Not there yet
 
-A real person behind a yes. On 25 December 2026, when the app went live, programs said it for us, in rehearsals. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)
+A real person behind a yes. On 25 December 2026, when the app went live, programs said it for us, in rehearsals. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/)

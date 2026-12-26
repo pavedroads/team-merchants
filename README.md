@@ -11,7 +11,7 @@ The people, the companies and the incidents on these pages are invented.
 
 <!-- pave:card:start -->
 
-[The team file](https://github.com/pavedroads/org/blob/main/teams/merchants.yaml) says who leads the team, who is in it, and which team is our buddy. [The rota](https://github.com/pavedroads/org/blob/main/rota.yaml) says who is on call. One day Pave writes all of this here, as a card. No program does that yet.
+[The team file](https://github.com/pavedroads/company-org/blob/main/teams/merchants.yaml) says who leads the team, who is in it, and which team is our buddy. [The rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml) says who is on call. One day Pave writes all of this here, as a card. No program does that yet.
 
 <!-- pave:card:end -->
 
@@ -27,6 +27,6 @@ No secret, no customer, no incident, no open flaw. Everybody can read these page
 
 ## Not there yet
 
-These pages are from 25 December 2026, the day on which the app went live. The businesses on it are played by small programs of ours. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the list that counts.
+These pages are from 25 December 2026, the day on which the app went live. The businesses on it are played by small programs of ours. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/) is the list that counts.
 
-Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/handbook/teams/).
+Our wikis and the handbook are [one site with one search](https://pavedroads.github.io/company-handbook/teams/).
