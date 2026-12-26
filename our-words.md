@@ -12,4 +12,4 @@
 | **agent** | a program that works for a business and decides its next step with a language model |
 | **assistant** | the part of our app that answers agents. It is not an agent itself |
 
-Charge, token and refund window are [words of Checkout](https://github.com/pavedroads/team-checkout/blob/main/our-words.md). Payout and owed are [words of Settlement](https://github.com/pavedroads/team-settlement/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/handbook/look-up/words/).
+Charge, token and refund window are [words of Checkout](https://github.com/pavedroads/team-checkout/blob/main/our-words.md). Payout and owed are [words of Settlement](https://github.com/pavedroads/team-settlement/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/company-handbook/look-up/words/).
