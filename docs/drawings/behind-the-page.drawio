@@ -108,7 +108,7 @@
       <mxPoint x="0" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="till-to-payments" value="that page&lt;br&gt;pays" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.606061;exitDx=0;exitDy=0;entryX=0;entryY=0.133333;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="till" target="payments">
+    <mxCell id="till-to-payments" value="the browser&lt;br&gt;pays" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.606061;exitDx=0;exitDy=0;entryX=0;entryY=0.133333;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="till" target="payments">
      <mxGeometry relative="1" as="geometry" x="0.1" y="0">
       <mxPoint x="0" y="0" as="offset" />
      </mxGeometry>
